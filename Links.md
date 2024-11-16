@@ -13,7 +13,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [PCの将棋盤を美しくする方法](https://note.com/ryosuke_kubo/n/ne5d5d9c3eba4)
 * 紹介記事
   * [Mac/Linuxでも楽しめる将棋アプリ「ShogiHome」が公開 ～オープンソース、Electron製 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1600459.html)
-  * [無料の将棋アプリ「ShogiHome」に初心者向けAIが搭載 ～居飛車と振り飛車を選択可能](https://forest.watch.impress.co.jp/docs/news/1637992.html)
+  * [無料の将棋アプリ「ShogiHome」に初心者向けAIが搭載 ～居飛車と振り飛車を選択可能 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1637992.html)
 
 # USI エンジン / USI Engines
 
