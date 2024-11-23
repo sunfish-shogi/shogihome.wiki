@@ -70,7 +70,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - [将棋ブラウザQ](https://www.sbrowser-q.com/) (閉鎖？)
 - [将棋丸](https://shogimaru.github.io/shogimaru/)
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
-- USI将棋（サイト閉鎖）
+- USI将棋 / プチ将棋（サイト閉鎖）
   - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
 
 # その他の将棋AIアプリ / Other Shogi AI Apps
