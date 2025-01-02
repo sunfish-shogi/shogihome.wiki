@@ -111,6 +111,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - [lishogi](https://lishogi.org/)
   - [将棋山脈](http://shogi-s.com/)
   - [CPU対戦 - SHOGI-EXTEND](https://www.shogi-extend.com/cpu-battle)
+  - [将棋ったー](https://shogitter.com/)
   - [つぼ将棋](https://www.afsgames.com/shogi.htm)
 
 # CSAプロトコル対局サーバー / CSA-Protocol Game Server
