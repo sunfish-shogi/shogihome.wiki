@@ -116,8 +116,22 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # CSAプロトコル対局サーバー / CSA-Protocol Game Server
 
-* [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html) ( [shogi-server](https://github.com/shogi-server/shogi-server) )
-* [TEST56](http://www2.ttcn.ne.jp/~tsuma/down2012.htm)
+- [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html) ( [shogi-server](https://github.com/shogi-server/shogi-server) )
+- [TEST56](http://www2.ttcn.ne.jp/~tsuma/down2012.htm)
+
+# その他の将棋関連製品 / Any Other Shogi Products
+
+- JavaScript 将棋盤
+  - [Kifu for JS](https://kifu-for-js.81.la/)
+  - [将棋タイム](https://spelunker2.wordpress.com/2018/09/20/shogitime/)
+  - [JavaScript将棋盤](https://jssb.jcytp.net/)
+- 局面図生成
+  - [Shogipic](https://shogipic.jp/)
+  - [クラウド将棋局面図ジェネレーター](https://sfenreader.appspot.com/)
+  - [将棋局面図の画像作成(SVG,PNG)](https://shogi.zukeran.org/shogi-draw/)
+- [ShogiBan to Kif](https://shogi.nkkuma.tokyo/)
+- [SHOGI-EXTEND](https://www.shogi-extend.com/)
+- [詰将棋メーカー](https://tsumeshogi.com/)
 
 # 画像素材 / Image Assets
 
