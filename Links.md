@@ -83,6 +83,7 @@ Please follow license of each softwares and services, and be careful not to caus
     - [Internet Archive](https://web.archive.org/web/20190330074317/http://www.geocities.jp/bonanza_shogi/)
   - 激指
     - [激指15](https://book.mynavi.jp/gekisashi15/)
+    - [激指16](https://book.mynavi.jp/shogi/products/detail/id=146342)
     - [激指 定跡道場5](https://book.mynavi.jp/ec/products/detail/id=134127)
   - [将棋神やねうら王](https://book.mynavi.jp/yaneura/)
   - [きのあ将棋](https://www.vector.co.jp/soft/win95/game/se334718.html)
@@ -109,6 +110,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - [PlayShogi](https://playshogi.com/)
   - [詰将棋メイト](https://shogimate.web.app/)
   - [lishogi](https://lishogi.org/)
+  - [PyChess](https://www.pychess.org/)
   - [将棋山脈](http://shogi-s.com/)
   - [CPU対戦 - SHOGI-EXTEND](https://www.shogi-extend.com/cpu-battle)
   - [将棋ったー](https://shogitter.com/)
