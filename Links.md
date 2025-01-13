@@ -108,7 +108,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - [将棋丸](https://shogimaru.github.io/shogimaru/)
   - [KENTO](https://www.kento-shogi.com/)
   - [PlayShogi](https://playshogi.com/)
-  - [詰将棋メイト](https://shogimate.web.app/)
+  - [将棋メイト](https://shogimate.pages.dev/)
   - [lishogi](https://lishogi.org/)
   - [PyChess](https://www.pychess.org/)
   - [将棋山脈](http://shogi-s.com/)
