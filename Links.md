@@ -20,14 +20,18 @@ Please follow license of each softwares and services, and be careful not to caus
 * やねうら王 / ふかうら王
   * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
-* [tanuki-](https://github.com/nodchip/tanuki-)
-  * [CHECKMATES IN TAN TAN たぬき (第 5 回世界将棋 AI 電竜戦 TSEC 指定局面戦バージョン)](https://lessertanuki.booth.pm/items/5879408) (2024-07-02 - 有料 9,800JPY)
-  * [お前、 CSA 会員にならねーか？ (tanuki- 第 34 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/5713519) (2024-05-05 - 有料 9,800JPY)
-  * [Lí-VENGE (tanuki- 第2回マイナビニュース杯電竜戦ハードウェア統一戦 決勝トーナメントバージョン)](https://lessertanuki.booth.pm/items/5522442) (2024/02/24 - 有料 9,800JPY)
-  * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
-  * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
+* tanuki-
+  * [BOOTH](https://lessertanuki.booth.pm/)
+    * [『ポンタマン』 (tanuki- 第 3 回世界将棋 AI 電竜戦ハードウェア統一戦バージョン)](https://lessertanuki.booth.pm/items/6572983) (2025-02-08 9,800JPY)
+    * [『ポン太がタヌキになりまして。』 (tanuki- 文部科学大臣杯第 5 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/6336060) (2024-12-01 9,800JPY)
+    * [CHECKMATES IN TAN TAN たぬき (第 5 回世界将棋 AI 電竜戦 TSEC 指定局面戦バージョン)](https://lessertanuki.booth.pm/items/5879408) (2024-07-02 - 有料 9,800JPY)
+    * [お前、 CSA 会員にならねーか？ (tanuki- 第 34 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/5713519) (2024-05-05 - 有料 9,800JPY)
+    * [Lí-VENGE (tanuki- 第2回マイナビニュース杯電竜戦ハードウェア統一戦 決勝トーナメントバージョン)](https://lessertanuki.booth.pm/items/5522442) (2024/02/24 - 有料 9,800JPY)
+  * [GitHub](https://github.com/nodchip/tanuki-)
+    * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
+    * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
 * 振電
-  * [2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
+  * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
 * 水匠
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
   * [やねうら王7.6.3 水匠5](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.3)
