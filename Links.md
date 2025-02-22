@@ -9,6 +9,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
   * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235)
+  * [将棋AIをフォルダで整理](https://note.com/ryosuke_kubo/n/ncfa0197a3896)
 * 画面設定解説記事
   * [PCの将棋盤を美しくする方法](https://note.com/ryosuke_kubo/n/ne5d5d9c3eba4)
 * 紹介記事
