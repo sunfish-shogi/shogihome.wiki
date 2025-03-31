@@ -35,9 +35,9 @@ ShogiHome で使用している Electron というフレームワークでは Ch
 
 Chrome の場合はアドレスバーに `chrome://gpu` と打ち込むと GPU に関する情報を取得できます。
 
-それと比べると簡易的な内容ですが、ShogiHome でも v1.22.0 からはデバッグメニューから GPU の情報を表示することが可能です。
+ShogiHome でも v1.22.0 からはデバッグメニューで GPU の情報を表示することが可能です。
 
-![スクリーンショット 2025-03-31 235348](https://github.com/user-attachments/assets/99e9aa65-ed2e-4be4-abbb-cded82c8670e)
+<img width="336" alt="スクリーンショット 2025-04-01 2 26 16" src="https://github.com/user-attachments/assets/7f8eb367-2683-4d2c-a6ee-ac5b47e63aea" />
 
 HWA が有効な場合と無効な場合それぞれの表示例は以下の通りです。（環境によって一部異なる場合があります。）
 
