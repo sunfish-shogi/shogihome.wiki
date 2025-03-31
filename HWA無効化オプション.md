@@ -26,8 +26,6 @@ ShogiHome で使用している Electron というフレームワークでは Ch
 
 そこで、ShogiHome v1.22.0 からは HWA を無効化するオプションを提供します。
 
-![スクリーンショット 2025-03-31 235531](https://github.com/user-attachments/assets/faeab9c3-00be-471a-86ff-6b63acb6803b)
-
 あくまで試験的な対応として、初期設定では HWA が有効なままとします。
 無効化する場合はアプリ設定の「開発者向け」から無効化し、アプリの再起動が必要です。
 
