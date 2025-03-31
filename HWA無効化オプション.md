@@ -26,5 +26,21 @@ ShogiHome で使用している Electron というフレームワークでは Ch
 
 そこで、ShogiHome v1.22.0 からは HWA を無効化するオプションを提供します。
 
+![スクリーンショット 2025-03-31 235531](https://github.com/user-attachments/assets/faeab9c3-00be-471a-86ff-6b63acb6803b)
+
 あくまで試験的な対応として、初期設定では HWA が有効なままとします。
 無効化する場合はアプリ設定の「開発者向け」から無効化し、アプリの再起動が必要です。
+
+# GPU に関する情報の確認方法
+
+Chrome の場合はアドレスバーに `chrome://gpu` と打ち込むと GPU に関する情報を取得できます。
+
+それと比べると簡易的な内容ですが、ShogiHome でも v1.22.0 からはデバッグメニューから GPU の情報を表示することが可能です。
+
+![スクリーンショット 2025-03-31 235348](https://github.com/user-attachments/assets/99e9aa65-ed2e-4be4-abbb-cded82c8670e)
+
+HWA が有効な場合と無効な場合それぞれの表示例は以下の通りです。（環境によって一部異なる場合があります。）
+
+![スクリーンショット 2025-03-31 235406](https://github.com/user-attachments/assets/29232b51-b6ac-4efd-843e-f309de13f48a)
+
+![スクリーンショット 2025-03-31 235548](https://github.com/user-attachments/assets/9c46d140-79c3-4abc-b73d-de3a64c31312)
