@@ -62,4 +62,6 @@ ShogiHome v1.21.x が WCSC で使われることを想定して、HWA を無効�
 
 このバージョンには GPU の情報を表示するメニューもありませんが、起動直後のアプリログに INFO レベルで出力されるようになっています。
 
-（現在、リリース準備中）
+- 2024/4/2 [v1.21.3-hwaoff](https://github.com/sunfish-shogi/shogihome/releases/tag/v1.21.3-hwaoff)
+
+なお、 GPU Feature Status や GPU Info はアプリログに INFO レベルで出力されます。
