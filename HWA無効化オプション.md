@@ -61,5 +61,6 @@ ShogiHome v1.21.x が WCSC で使われることを想定して、HWA を無効�
 アプリ設定で選ぶことはできない代わりに HWA が常に無効化される特別バージョンです。
 
 - 2024/4/2 [v1.21.3-hwaoff](https://github.com/sunfish-shogi/shogihome/releases/tag/v1.21.3-hwaoff)
+- 2024/4/12 [v1.21.4-hwaoff](https://github.com/sunfish-shogi/shogihome/releases/tag/v1.21.4-hwaoff)
 
 なお、 GPU Feature Status や GPU Info はアプリログに INFO レベルで出力されます。
