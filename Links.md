@@ -23,6 +23,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
 * tanuki-
   * [BOOTH](https://lessertanuki.booth.pm/)
+    * [『INUGAMI』 (tanuki- 第 35 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/6881780) (2025-05-05 9,800JPY)
     * [『ポンタマン』 (tanuki- 第 3 回世界将棋 AI 電竜戦ハードウェア統一戦バージョン)](https://lessertanuki.booth.pm/items/6572983) (2025-02-08 9,800JPY)
     * [『ポン太がタヌキになりまして。』 (tanuki- 文部科学大臣杯第 5 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/6336060) (2024-12-01 9,800JPY)
     * [CHECKMATES IN TAN TAN たぬき (第 5 回世界将棋 AI 電竜戦 TSEC 指定局面戦バージョン)](https://lessertanuki.booth.pm/items/5879408) (2024-07-02 - 有料 9,800JPY)
