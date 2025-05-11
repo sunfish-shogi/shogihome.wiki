@@ -134,6 +134,10 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # その他の将棋関連製品 / Any Other Shogi Products
 
+- 棋譜管理
+  - [Kifu for Windows](http://kakinoki.o.oo7.jp/)
+  - [KifuBase](http://kakinoki.o.oo7.jp/)
+  - [棋譜エクスプローラー](http://kifu.siganus.com/)
 - JavaScript 将棋盤
   - [Kifu for JS](https://kifu-for-js.81.la/)
   - [Kifu for JavaScript Free](http://kakinoki.o.oo7.jp/)
