@@ -14,6 +14,9 @@ Please follow license of each softwares and services, and be careful not to caus
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
   * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235)
   * [将棋AIをフォルダで整理](https://note.com/ryosuke_kubo/n/ncfa0197a3896)
+  * [インストールせずに使える将棋AI](https://note.com/ryosuke_kubo/n/n59a904aec989)
+  * [将棋AIの「NPS」と「探索局面数」への誤解](https://note.com/ryosuke_kubo/n/n93135f15f604)
+  * [BookConvを使った定跡ファイル変換](https://note.com/ryosuke_kubo/n/n1de5c7f363ea)
 * 外部掲載
   * [Mac/Linuxでも楽しめる将棋アプリ「ShogiHome」が公開 ～オープンソース、Electron製 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1600459.html)
   * [無料の将棋アプリ「ShogiHome」に初心者向けAIが搭載 ～居飛車と振り飛車を選択可能 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1637992.html)
@@ -134,10 +137,11 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # その他の将棋関連製品 / Any Other Shogi Products
 
-- 棋譜管理
+- 棋譜・定跡管理
   - [Kifu for Windows](http://kakinoki.o.oo7.jp/)
   - [KifuBase](http://kakinoki.o.oo7.jp/)
   - [棋譜エクスプローラー](http://kifu.siganus.com/)
+  - [BookConv](https://github.com/ai5/BookConv)
 - JavaScript 将棋盤
   - [Kifu for JS](https://kifu-for-js.81.la/)
   - [Kifu for JavaScript Free](http://kakinoki.o.oo7.jp/)
