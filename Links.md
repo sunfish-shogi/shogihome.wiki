@@ -81,6 +81,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - [将棋所](http://shogidokoro2.stars.ne.jp/)
 - [ShogiGUI](http://shogigui.siganus.com/)
 - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
+- [MyShogi](https://github.com/yaneurao/MyShogi)
 - [将棋ブラウザQ](https://www.sbrowser-q.com/) (閉鎖？)
 - [将棋丸](https://shogimaru.github.io/shogimaru/)
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
