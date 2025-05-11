@@ -145,6 +145,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - JavaScript 将棋盤
   - [Kifu for JS](https://kifu-for-js.81.la/)
   - [Kifu for JavaScript Free](http://kakinoki.o.oo7.jp/)
+  - [ShogiPlayer](https://akicho8.github.io/shogi-player/)
   - [将棋タイム](https://spelunker2.wordpress.com/2018/09/20/shogitime/)
   - [JavaScript将棋盤](https://jssb.jcytp.net/)
 - 局面図生成
