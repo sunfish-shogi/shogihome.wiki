@@ -43,6 +43,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * 水匠
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
   * [やねうら王7.6.3 水匠5](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.3)
+  * [SuishoInfo（評価値バー＆推定選択率）](https://www.youtube.com/watch?v=8S0go8N7A60)
   * [ShogiEvalBar（評価値バー）](https://www.youtube.com/watch?v=32WBQUs4u-U)
   * [SCWindow（推定選択率）](https://www.youtube.com/watch?v=IeAWgFXvy8c)
   * [SuishoBook_DR3（角換わり水匠定跡）](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
