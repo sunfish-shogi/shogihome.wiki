@@ -38,6 +38,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [GitHub](https://github.com/nodchip/tanuki-)
     * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
     * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
+* [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
 * 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
 * 水匠
