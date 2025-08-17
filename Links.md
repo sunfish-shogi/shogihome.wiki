@@ -145,12 +145,15 @@ Please follow license of each softwares and services, and be careful not to caus
   - [KifuBase](http://kakinoki.o.oo7.jp/)
   - [棋譜エクスプローラー](http://kifu.siganus.com/)
   - [BookConv](https://github.com/ai5/BookConv)
+  - [将棋MAP](https://shogimap.com/)
+  - [棋譜UP](https://kifup.jcytp.net/)
 - JavaScript 将棋盤
   - [Kifu for JS](https://kifu-for-js.81.la/)
   - [Kifu for JavaScript Free](http://kakinoki.o.oo7.jp/)
   - [ShogiPlayer](https://akicho8.github.io/shogi-player/)
   - [将棋タイム](https://spelunker2.wordpress.com/2018/09/20/shogitime/)
   - [JavaScript将棋盤](https://jssb.jcytp.net/)
+  - [shogizumen.js](http://maasa.g2.xrea.com/shogizumen/)
 - 局面図生成
   - [Shogipic](https://shogipic.jp/)
   - [クラウド将棋局面図ジェネレーター](https://sfenreader.appspot.com/)
@@ -158,6 +161,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - [ShogiBan to Kif](https://shogi.nkkuma.tokyo/)
 - [SHOGI-EXTEND](https://www.shogi-extend.com/)
 - [詰将棋メーカー](https://tsumeshogi.com/)
+- [sylwi-kifu-vue](https://sylwi.mzr.jp/#/)
 
 # 画像素材 / Image Assets
 
