@@ -7,10 +7,10 @@ Please follow license of each softwares and services, and be careful not to caus
 # 記事 / Articles
 
 * ShogiHome 解説記事
-  * [ShogiHome v1.25.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0c3e23ccfc01)
-  * [ShogiHome 2025年5月最新情報 / v1.23.0 リリース](https://note.com/ryosuke_kubo/n/n9942b733298f)
-  * [PCの将棋盤を美しくする方法](https://note.com/ryosuke_kubo/n/ne5d5d9c3eba4)
   * [Electronを使ったPC向け将棋アプリ開発](https://qiita.com/sunfish-shogi/items/e58065a0f38f5888d845)
+  * [PCの将棋盤を美しくする方法](https://note.com/ryosuke_kubo/n/ne5d5d9c3eba4)
+  * [ShogiHome 2025年5月最新情報 / v1.23.0 リリース](https://note.com/ryosuke_kubo/n/n9942b733298f)
+  * [ShogiHome v1.25.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0c3e23ccfc01)
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
   * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235)
@@ -22,6 +22,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [Mac/Linuxでも楽しめる将棋アプリ「ShogiHome」が公開 ～オープンソース、Electron製 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1600459.html)
   * [無料の将棋アプリ「ShogiHome」に初心者向けAIが搭載 ～居飛車と振り飛車を選択可能 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1637992.html)
   * [フリーの将棋アプリ「ShogiHome」v1.22.0、GPUアクセラレーションのON/OFFが可能に | 窓の杜](https://forest.watch.impress.co.jp/docs/news/2006869.html)
+  * [将棋AI同士の熱闘も気軽に観戦可能になったフリーの将棋アプリ「ShogiHome」v1.24.0 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/2029409.html)
 
 # USI エンジン / USI Engines
 
