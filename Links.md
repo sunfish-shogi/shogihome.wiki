@@ -7,6 +7,7 @@ Please follow license of each softwares and services, and be careful not to caus
 # 記事 / Articles
 
 * ShogiHome 解説記事
+  * [ShogiHome v1.25.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0c3e23ccfc01)
   * [ShogiHome 2025年5月最新情報 / v1.23.0 リリース](https://note.com/ryosuke_kubo/n/n9942b733298f)
   * [PCの将棋盤を美しくする方法](https://note.com/ryosuke_kubo/n/ne5d5d9c3eba4)
   * [Electronを使ったPC向け将棋アプリ開発](https://qiita.com/sunfish-shogi/items/e58065a0f38f5888d845)
