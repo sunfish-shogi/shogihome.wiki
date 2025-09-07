@@ -11,6 +11,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [PCの将棋盤を美しくする方法](https://note.com/ryosuke_kubo/n/ne5d5d9c3eba4)
   * [ShogiHome 2025年5月最新情報 / v1.23.0 リリース](https://note.com/ryosuke_kubo/n/n9942b733298f)
   * [ShogiHome v1.25.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0c3e23ccfc01)
+  * [ShogiHome をインストールできるパッケージ管理ツール](https://note.com/ryosuke_kubo/n/nba660db0e04f)
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
   * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235)
