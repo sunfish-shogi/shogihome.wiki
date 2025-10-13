@@ -54,6 +54,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [SuishoBook_DR3（角換わり水匠定跡）](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
 * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
 * BLOSSOM
+  * [v00.02](https://x.com/senninha_a/status/1977736020062789916)
   * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872)
 * [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
