@@ -14,10 +14,11 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiHome をインストールできるパッケージ管理ツール](https://note.com/ryosuke_kubo/n/nba660db0e04f)
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
-  * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235)
   * [将棋AIをフォルダで整理](https://note.com/ryosuke_kubo/n/ncfa0197a3896)
-  * [インストールせずに使える将棋AI](https://note.com/ryosuke_kubo/n/n59a904aec989)
   * [将棋AIの「NPS」と「探索局面数」への誤解](https://note.com/ryosuke_kubo/n/n93135f15f604)
+  * [将棋AIのハッシュ使用率](https://note.com/ryosuke_kubo/n/n83ed58ca32a7)
+  * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235)
+  * [インストールせずに使える将棋AI](https://note.com/ryosuke_kubo/n/n59a904aec989)
   * [BookConvを使った定跡ファイル変換](https://note.com/ryosuke_kubo/n/n1de5c7f363ea)
 * メディア掲載
   * [あったら便利かなというツールを 藤井聡太王位 名古屋城こども王位戦 - YouTube](https://youtu.be/6QqXIseslOY?si=opPpl021CWB9PDI3&t=875) - 中日新聞 東京新聞 将棋【公式】 YouTube チャンネル
