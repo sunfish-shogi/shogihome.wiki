@@ -53,7 +53,9 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiEvalBar（評価値バー）](https://www.youtube.com/watch?v=32WBQUs4u-U)
   * [SCWindow（推定選択率）](https://www.youtube.com/watch?v=IeAWgFXvy8c)
   * [SuishoBook_DR3（角換わり水匠定跡）](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
-* [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
+* Phonanza
+  * [Phonanza TSEC6&WCSC35](https://park.jp/service_menu/13648) (2025-06-30 3,000JPY)
+  * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
 * BLOSSOM
   * [v00.02](https://x.com/senninha_a/status/1977736020062789916)
   * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872)
