@@ -34,6 +34,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
 * tanuki-
   * [BOOTH](https://lessertanuki.booth.pm/)
+    * [『お袖狸』 (tanuki- 文部科学大臣杯第 6 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/7733230) (2025-12-07 9,800JPY)
     * [『INUGAMI』 (tanuki- 第 35 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/6881780) (2025-05-05 9,800JPY)
     * [『ポンタマン』 (tanuki- 第 3 回世界将棋 AI 電竜戦ハードウェア統一戦バージョン)](https://lessertanuki.booth.pm/items/6572983) (2025-02-08 9,800JPY)
     * [『ポン太がタヌキになりまして。』 (tanuki- 文部科学大臣杯第 5 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/6336060) (2024-12-01 9,800JPY)
@@ -43,10 +44,10 @@ Please follow license of each softwares and services, and be careful not to caus
   * [GitHub](https://github.com/nodchip/tanuki-)
     * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
     * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
+* [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
 * [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
-* 振電
+* 水匠 / 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
-* 水匠
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
   * [やねうら王7.6.3 水匠5](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.3)
   * [SuishoInfo（評価値バー＆推定選択率）](https://www.youtube.com/watch?v=8S0go8N7A60)
@@ -54,11 +55,11 @@ Please follow license of each softwares and services, and be careful not to caus
   * [SCWindow（推定選択率）](https://www.youtube.com/watch?v=IeAWgFXvy8c)
   * [SuishoBook_DR3（角換わり水匠定跡）](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
 * [奏乗](https://fuuppi.booth.pm/items/7736387) (2025-12-07 4,980JPY)
+* BLOSSOM
+  * [v00.02](https://x.com/senninha_a/status/1977736020062789916) (2025-10-13)
+  * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872) (2023-05-06)
 * [Phonanza TSEC6&WCSC35](https://park.jp/service_menu/13648) (2025-06-30 3,000JPY)
 * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
-* BLOSSOM
-  * [v00.02](https://x.com/senninha_a/status/1977736020062789916)
-  * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872)
 * [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [Qhapaq](https://github.com/qhapaq-49/qhapaq-bin/releases)
