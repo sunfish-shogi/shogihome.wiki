@@ -60,12 +60,13 @@ Please follow license of each softwares and services, and be careful not to caus
 * [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
 * [Phonanza TSEC6&WCSC35](https://park.jp/service_menu/13648) (2025-06-30 3,000JPY)
 * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
+* Lightweight
+  * [Lightweightのモデル公開（WCSC33ver）](https://rheinmetall.hatenablog.com/entry/2023/05/06/120000) (2023-05-06)
+* [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
+  * [dlshogi(第2回世界将棋AI電竜戦エキシビジョンバージョン)のWindows版ビルド済みファイル公開](https://tadaoyamaoka.hatenablog.com/entry/2021/08/17/000710) (2021-08-17)
 * [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [Qhapaq](https://github.com/qhapaq-49/qhapaq-bin/releases)
-* [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
-* Lightweight
-  * [Lightweightのモデル公開（WCSC33ver）](https://rheinmetall.hatenablog.com/entry/2023/05/06/120000)
 * [AobaZero](https://github.com/kobanium/aobazero)
 * [Miacis](https://github.com/SakodaShintaro/Miacis)
 * [技巧](https://github.com/gikou-official/Gikou)
