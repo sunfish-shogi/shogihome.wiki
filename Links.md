@@ -126,6 +126,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - 将皇
     - [Android](https://play.google.com/store/apps/details?id=jp.ken1shogi)
     - [iOS](https://apps.apple.com/jp/app/%E5%B0%86%E6%A3%8B%E3%82%A2%E3%83%97%E3%83%AA-%E5%B0%86%E7%9A%87/id525195399)
+  - [iShogi](https://ishogi.app/)
   - [Miacis将棋](https://play.google.com/store/apps/details?id=com.tokumini.miacisshogi)
 - Web
   - [棋神アナリティクス](https://kishin-analytics.heroz.jp/)
@@ -144,6 +145,8 @@ Please follow license of each softwares and services, and be careful not to caus
   - [CPU対戦 - SHOGI-EXTEND](https://www.shogi-extend.com/cpu-battle)
   - [将棋ったー](https://shogitter.com/)
   - [つぼ将棋](https://www.afsgames.com/shogi.htm)
+- その他
+  - [Elastic Shogi](https://elasticshogi.com/)
 
 # CSAプロトコル対局サーバー / CSA-Protocol Game Server
 
