@@ -14,6 +14,10 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiHome をインストールできるパッケージ管理ツール](https://note.com/ryosuke_kubo/n/nba660db0e04f)
   * [棋譜一括管理ツールと ShogiHome の連携方法](https://note.com/ryosuke_kubo/n/ne960fa838aa6)
   * [ShogiHome v1.26.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n4d8b42074b27)
+  * [ShogiHome のアプリ設定を使いこなす](https://note.com/ryosuke_kubo/n/n2d312d10f908)
+  * [ShogiHome の勝率換算グラフ](https://note.com/ryosuke_kubo/n/n2c1cf65f6e4e)
+  * [ShogiHome のしおり機能を使いこなす](https://note.com/ryosuke_kubo/n/na81ace5eea9a)
+  * [ShogiHome のカスタムレイアウト機能を使いこなす](https://note.com/ryosuke_kubo/n/n0008cb4f87ca)
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
   * [将棋AIをフォルダで整理](https://note.com/ryosuke_kubo/n/ncfa0197a3896)
