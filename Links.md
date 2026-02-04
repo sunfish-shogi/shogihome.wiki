@@ -106,6 +106,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
 - USI将棋 / プチ将棋（サイト閉鎖）
   - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
+- [BCMGames (旧BCMShogi)](https://www.chessvariants.com/programs.dir/bcmshogi.html)
 
 # その他の将棋AIアプリ / Other Shogi AI Apps
 
