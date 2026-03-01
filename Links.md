@@ -19,6 +19,8 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiHome のしおり機能を使いこなす](https://note.com/ryosuke_kubo/n/na81ace5eea9a)
   * [ShogiHome のカスタムレイアウト機能を使いこなす](https://note.com/ryosuke_kubo/n/n0008cb4f87ca)
   * [ShogiHome に自作 AI をバンドルする方法](https://note.com/ryosuke_kubo/n/n50db5757ae79)
+  * [ShogiHome の履歴機能を使いこなす](https://note.com/ryosuke_kubo/n/n4f4f94daa30e)
+  * [ShogiHome の棋譜一括変換を使いこなす](https://note.com/ryosuke_kubo/n/ndecb32c15ec9)
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
   * [将棋AIをフォルダで整理](https://note.com/ryosuke_kubo/n/ncfa0197a3896)
