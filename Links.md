@@ -105,12 +105,13 @@ Please follow license of each softwares and services, and be careful not to caus
 - [ShogiGUI](http://shogigui.siganus.com/)
 - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
 - [MyShogi](https://github.com/yaneurao/MyShogi)
-- [将棋ブラウザQ](https://www.sbrowser-q.com/) (閉鎖？)
+- [ShogiBoardQ](https://hnakada123.github.io/ShogiBoardQ/)
 - [将棋丸](https://shogimaru.github.io/shogimaru/)
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
+- [BCMGames (旧BCMShogi)](https://www.chessvariants.com/programs.dir/bcmshogi.html)
+- [将棋ブラウザQ](https://www.sbrowser-q.com/) (閉鎖？)
 - USI将棋 / プチ将棋（サイト閉鎖）
   - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
-- [BCMGames (旧BCMShogi)](https://www.chessvariants.com/programs.dir/bcmshogi.html)
 
 # その他の将棋AIアプリ / Other Shogi AI Apps
 
