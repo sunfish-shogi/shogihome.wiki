@@ -150,6 +150,8 @@ Please follow license of each softwares and services, and be careful not to caus
   - [KENTO](https://www.kento-shogi.com/)
   - [PlayShogi](https://playshogi.com/)
   - [将棋メイト](https://shogimate.pages.dev/)
+  - [ラム将棋](https://ramu-shogi.sh11235.com/)
+  - [将棋ひろば](https://book.mynavi.jp/shogi/taikyoku/)
   - [lishogi](https://lishogi.org/)
   - [PyChess](https://www.pychess.org/)
   - [将棋山脈](http://shogi-s.com/)
