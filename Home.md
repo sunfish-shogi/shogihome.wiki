@@ -13,6 +13,7 @@
 
 - [README](https://github.com/sunfish-shogi/shogihome/blob/main/README.md)
 - [CONTRIBUTING](https://github.com/sunfish-shogi/shogihome/blob/main/CONTRIBUTING.md)
+- [ShogiHome の開発をするときのセキュリティ](https://note.com/ryosuke_kubo/n/n790345a2b9aa) (note)
 - [技術スタック / Technology Stack](./技術スタック)
 - [設計 / Architecture](./設計)
 - [開発者向け機能の使い方 / Usage for engineer](./開発者向け機能の使い方)
