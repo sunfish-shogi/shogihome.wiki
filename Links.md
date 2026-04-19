@@ -114,6 +114,12 @@ Please follow license of each softwares and services, and be careful not to caus
 - USI将棋 / プチ将棋（サイト閉鎖）
   - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
 
+# コマンドラインツール / Command Line Tools
+
+- [usi-csa-bridge](https://www.npmjs.com/package/usi-csa-bridge)
+- [87flowers/shogitest](https://github.com/87flowers/shogitest)
+- [ai5/shogi_repeat](https://github.com/ai5/shogi_repeat)
+
 # その他の将棋AIアプリ / Other Shogi AI Apps
 
 - PC
