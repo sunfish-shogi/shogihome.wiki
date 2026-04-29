@@ -22,6 +22,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiHome の履歴機能を使いこなす](https://note.com/ryosuke_kubo/n/n4f4f94daa30e)
   * [ShogiHome の棋譜一括変換を使いこなす](https://note.com/ryosuke_kubo/n/ndecb32c15ec9)
   * [ShogiHome v1.27.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0b7ef8b31aec)
+  * [ShogiHome の開発をするときのセキュリティ](https://note.com/ryosuke_kubo/n/n790345a2b9aa)
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
   * [将棋AIをフォルダで整理](https://note.com/ryosuke_kubo/n/ncfa0197a3896)
