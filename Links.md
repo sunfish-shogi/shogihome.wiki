@@ -56,11 +56,19 @@ Please follow license of each softwares and services, and be careful not to caus
   * [GitHub](https://github.com/nodchip/tanuki-)
     * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
     * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
-* [奏乗](https://fuuppi.booth.pm/items/7736387) (2025-12-07 有料 4,980JPY)
+* Penguin & Fuuppi
+  * [奏乗](https://fuuppi.booth.pm/items/7736387) (2025-12-07 有料 4,980JPY)
+* Penguin
+  * [Phonanza TSEC6&WCSC35](https://park.jp/service_menu/13648) (2025-06-30 3,000JPY)
+  * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
+* Fuupi
+  * [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
 * BLOSSOM
   * [v00.02](https://x.com/senninha_a/status/1977736020062789916) (2025-10-13)
   * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872) (2023-05-06)
-* [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
+* Aoba
+  * [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
+  * [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
 * 水匠 / 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
@@ -69,9 +77,6 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiEvalBar（評価値バー）](https://www.youtube.com/watch?v=32WBQUs4u-U)
   * [SCWindow（推定選択率）](https://www.youtube.com/watch?v=IeAWgFXvy8c)
   * [SuishoBook_DR3（角換わり水匠定跡）](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
-* [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
-* [Phonanza TSEC6&WCSC35](https://park.jp/service_menu/13648) (2025-06-30 3,000JPY)
-* [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
 * Lightweight
   * [Lightweightのモデル公開（WCSC33ver）](https://rheinmetall.hatenablog.com/entry/2023/05/06/120000) (2023-05-06)
 * [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
