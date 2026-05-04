@@ -41,6 +41,9 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # USI エンジン / USI Engines
 
+最近の WCSC や電竜戦に出場しているエンジンはできるだけ記載しています。
+記載漏れや誤記がある場合は [フォーム](https://form.run/@sunfish-shogi-1650819491) にて不具合報告としてご連絡ください。
+
 * やねうら王 / ふかうら王
   * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
