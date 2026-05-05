@@ -41,7 +41,7 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # USI エンジン / USI Engines
 
-最近の WCSC や電竜戦に出場しているエンジンはできる限り記載します。
+最近の WCSC や電竜戦に出場しているエンジンはできる限り記載しますが、漏れているものが多数あると思われます。
 記載漏れや誤記は各種 SNS (e.g., Discord, X) または [フォーム](https://form.run/@sunfish-shogi-1650819491) にて不具合報告としてご連絡ください。
 
 * やねうら王 / ふかうら王
@@ -67,6 +67,8 @@ Please follow license of each softwares and services, and be careful not to caus
   * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
 * Fuupi
   * [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
+* ponkotsu
+  * [ponkotsu第35回世界コンピュータ将棋選手権バージョン](https://booth.pm/ja/items/6891039) (2025-05-06 2,000JPY)
 * BLOSSOM
   * [v00.02](https://x.com/senninha_a/status/1977736020062789916) (2025-10-13)
   * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872) (2023-05-06)
