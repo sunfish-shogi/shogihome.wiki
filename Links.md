@@ -49,6 +49,8 @@ Please follow license of each softwares and services, and be careful not to caus
 ぜひ、やねうら王プロジェクトの支援をご検討ください。
 やねうら王プロジェクトの支援者は、不定期で水匠や大規模定跡データの最新版を受け取ることができます。
 
+応援したい開発者が居る場合は、ぜひ個々の有料エンジンを購入して開発を支援することをご検討ください。
+
 * やねうら王 / ふかうら王
   * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
