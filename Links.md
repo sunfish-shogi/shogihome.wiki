@@ -6,14 +6,16 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # 記事 / Articles
 
+* ShogiHome リリース記事
+  * [ShogiHome 2025年5月最新情報 / v1.23.0 リリース](https://note.com/ryosuke_kubo/n/n9942b733298f)
+  * [ShogiHome v1.25.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0c3e23ccfc01)
+  * [ShogiHome v1.26.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n4d8b42074b27)
+  * [ShogiHome v1.27.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0b7ef8b31aec)
 * ShogiHome 解説記事
   * [Electronを使ったPC向け将棋アプリ開発](https://qiita.com/sunfish-shogi/items/e58065a0f38f5888d845)
   * [PCの将棋盤を美しくする方法](https://note.com/ryosuke_kubo/n/ne5d5d9c3eba4)
-  * [ShogiHome 2025年5月最新情報 / v1.23.0 リリース](https://note.com/ryosuke_kubo/n/n9942b733298f)
-  * [ShogiHome v1.25.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0c3e23ccfc01)
   * [ShogiHome をインストールできるパッケージ管理ツール](https://note.com/ryosuke_kubo/n/nba660db0e04f)
   * [棋譜一括管理ツールと ShogiHome の連携方法](https://note.com/ryosuke_kubo/n/ne960fa838aa6)
-  * [ShogiHome v1.26.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n4d8b42074b27)
   * [ShogiHome のアプリ設定を使いこなす](https://note.com/ryosuke_kubo/n/n2d312d10f908)
   * [ShogiHome の勝率換算グラフ](https://note.com/ryosuke_kubo/n/n2c1cf65f6e4e)
   * [ShogiHome のしおり機能を使いこなす](https://note.com/ryosuke_kubo/n/na81ace5eea9a)
@@ -21,7 +23,6 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiHome に自作 AI をバンドルする方法](https://note.com/ryosuke_kubo/n/n50db5757ae79)
   * [ShogiHome の履歴機能を使いこなす](https://note.com/ryosuke_kubo/n/n4f4f94daa30e)
   * [ShogiHome の棋譜一括変換を使いこなす](https://note.com/ryosuke_kubo/n/ndecb32c15ec9)
-  * [ShogiHome v1.27.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n0b7ef8b31aec)
   * [ShogiHome の開発をするときのセキュリティ](https://note.com/ryosuke_kubo/n/n790345a2b9aa)
 * 将棋 AI 解説記事
   * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
