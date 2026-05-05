@@ -54,7 +54,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
 * tanuki-
   * [BOOTH](https://lessertanuki.booth.pm/)
-    * **NEW** [『zimetu』 (tanuki- 『王者の盤狂わせ』公式 X アカウント 1000 フォロワー達成記念バージョン)](https://lessertanuki.booth.pm/items/7916789) (2026-01-26 無料)
+    * [『zimetu』 (tanuki- 『王者の盤狂わせ』公式 X アカウント 1000 フォロワー達成記念バージョン)](https://lessertanuki.booth.pm/items/7916789) (2026-01-26 無料)
     * [『お袖狸』 (tanuki- 文部科学大臣杯第 6 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/7733230) (2025-12-07 有料 9,800JPY)
     * [『INUGAMI』 (tanuki- 第 35 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/6881780) (2025-05-05 有料 9,800JPY)
     * [『ポンタマン』 (tanuki- 第 3 回世界将棋 AI 電竜戦ハードウェア統一戦バージョン)](https://lessertanuki.booth.pm/items/6572983) (2025-02-08 有料 9,800JPY)
@@ -78,7 +78,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [v00.02](https://x.com/senninha_a/status/1977736020062789916) (2025-10-13)
   * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872) (2023-05-06)
 * Aoba
-  * **NEW** [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
+  * [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
   * [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
 * 水匠（旧バージョン） / 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
