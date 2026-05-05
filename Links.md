@@ -56,6 +56,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
 * tanuki-
   * [BOOTH](https://lessertanuki.booth.pm/)
+    * [将棋 AI 『六角堂狸』 (tanuki- 第 36 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/8303452) (2026-05-05 有料 9,800JPY)
     * [『zimetu』 (tanuki- 『王者の盤狂わせ』公式 X アカウント 1000 フォロワー達成記念バージョン)](https://lessertanuki.booth.pm/items/7916789) (2026-01-26 無料)
     * [『お袖狸』 (tanuki- 文部科学大臣杯第 6 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/7733230) (2025-12-07 有料 9,800JPY)
     * [『INUGAMI』 (tanuki- 第 35 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/6881780) (2025-05-05 有料 9,800JPY)
