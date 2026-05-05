@@ -43,7 +43,7 @@ Please follow license of each softwares and services, and be careful not to caus
 # USI エンジン / USI Engines
 
 最近の WCSC や電竜戦に出場しているエンジンはできる限り記載しますが、漏れているものが多数あると思われます。
-記載漏れや誤記は各種 SNS (e.g., Discord, X) または [フォーム](https://form.run/@sunfish-shogi-1650819491) にて不具合報告としてご連絡ください。
+記載漏れや誤記は各種 SNS (e.g., Discord, X) でご連絡いただくか、[フォーム](https://form.run/@sunfish-shogi-1650819491) の不具合報告で送信してください。
 
 水匠や tanuki- など多くのエンジンは、やねうら王をベースに開発されています。
 ぜひ、やねうら王プロジェクトの支援をご検討ください。
