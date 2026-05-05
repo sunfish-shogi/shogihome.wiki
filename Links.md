@@ -45,6 +45,10 @@ Please follow license of each softwares and services, and be careful not to caus
 最近の WCSC や電竜戦に出場しているエンジンはできる限り記載しますが、漏れているものが多数あると思われます。
 記載漏れや誤記は各種 SNS (e.g., Discord, X) または [フォーム](https://form.run/@sunfish-shogi-1650819491) にて不具合報告としてご連絡ください。
 
+水匠や tanuki- など多くのエンジンは、やねうら王をベースに開発されています。
+ぜひ、やねうら王プロジェクトの支援をご検討ください。
+やねうら王プロジェクトの支援者は、不定期で水匠や大規模定跡データの最新版を受け取ることができます。
+
 * やねうら王 / ふかうら王
   * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
@@ -76,7 +80,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * Aoba
   * [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
   * [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
-* 水匠 / 振電
+* 水匠（旧バージョン） / 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
   * [やねうら王7.6.3 水匠5](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.3)
