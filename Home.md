@@ -21,6 +21,7 @@
 - [規格 / Standards](./規格)
 - [CSAプロトコル対応サーバーの利用方法](./CSA-プロトコル対応サーバーの利用方法)
 - [HWA無効化オプション](./HWA無効化オプション)
+- [CSAプロトコルの安定性に関する設定](./CSAプロトコルの安定性に関する設定)
 - トラブルシューティング / Trouble Shooting
   - [ログの設定手順 / Setup Logs](https://github.com/sunfish-shogi/shogihome/wiki/開発者向け機能の使い方#ログ)
   - [シェルスクリプトやインタプリタ型言語でエンジンを実行したい方へ / Setup Engins with Shell Script or Interpreter](./シェルスクリプトやインタプリタ型言語でエンジンを実行したい方へ)
