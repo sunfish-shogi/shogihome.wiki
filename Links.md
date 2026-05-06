@@ -73,7 +73,7 @@ Please follow license of each softwares and services, and be careful not to caus
     * [奏乗 WCSC36版](https://fuuppi.booth.pm/items/8311823) (2026-05-05 有料 4,980JPY)
     * [奏乗 DR6版](https://fuuppi.booth.pm/items/7736387) (2025-12-07 有料 4,980JPY)
   * Penguin
-    * [Phonanza TSEC6&WCSC35](https://park.jp/service_menu/13648) (2025-06-30 3,000JPY)
+    * [Phonanza TSEC6&WCSC35](https://park.jp/service_menu/13648) (2025-06-30 有料 3,000JPY)
     * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
   * Fuupi
     * [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
