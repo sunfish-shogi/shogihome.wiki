@@ -28,7 +28,9 @@ ShogiHome を使うと OS の Keep-Alive が有効になりますが、それで
 
 空行の送信はプロトコルの規定により 30 秒以上の間隔を空ける必要があり、 ShogiHome では 40 秒程度に設定することを推奨しています。
 
-<img width="573" height="574" alt="スクリーンショット 2026-05-06 23 47 50" src="https://github.com/user-attachments/assets/a6d76292-8d72-493b-8cc0-decd8b66a35b" />
+CSA 通信対局ダイアログで設定が可能です。 v1.28.0 以降を新規にインストールした場合のみデフォルトで有効となります。それ以前に CSA 通信対局機能を利用している場合は必要に応じて設定を有効化してください。
+
+<img width="400" alt="スクリーンショット 2026-05-06 23 47 50" src="https://github.com/user-attachments/assets/a6d76292-8d72-493b-8cc0-decd8b66a35b" />
 
 ## NoDelay (Nagle アルゴリズム無効化) - v1.28.0 新機能
 
