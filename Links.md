@@ -79,6 +79,8 @@ Please follow license of each softwares and services, and be careful not to caus
     * [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
 * ponkotsu
   * [ponkotsu第35回世界コンピュータ将棋選手権バージョン](https://booth.pm/ja/items/6891039) (2025-05-06 有料 2,000JPY)
+* ねね将棋
+  * [WCSC36ビルド](https://github.com/select766/shogi-nnue-experiment-2026/releases/tag/wcsc36) (2026-04-29) [ブログ記事](https://select766.hatenablog.com/entry/2026/05/06/190100)
 * BLOSSOM
   * [v00.02](https://x.com/senninha_a/status/1977736020062789916) (2025-10-13)
   * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872) (2023-05-06)
