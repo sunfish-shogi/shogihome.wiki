@@ -100,6 +100,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
   * [dlshogi(第2回世界将棋AI電竜戦エキシビジョンバージョン)のWindows版ビルド済みファイル公開](https://tadaoyamaoka.hatenablog.com/entry/2021/08/17/000710) (2021-08-17)
 * [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
+* [HCPU Shogi](https://github.com/toame/hcpu_shogi/releases) (駒落ち専用)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [Qhapaq](https://github.com/qhapaq-49/qhapaq-bin/releases)
 * [AobaZero](https://github.com/kobanium/aobazero)
