@@ -112,6 +112,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * [ZigJig](https://github.com/ai5/ZigJig)
 * [Z Shogi](https://github.com/usumerican/zshogi)
 * [うさぴょん2](http://usapyon.game.coocan.jp/usapyon2/)
+* [Dainagon](https://github.com/Harumichi-Toshiki/Dainagon/releases)
 * [Bonanza6.0 USI](http://garnet-alice.net/shogiengine/bonanza_usi/)
 * [Sunfish](https://github.com/sunfish-shogi/sunfish4)
 * [Spear](http://www.cloud.teu.ac.jp/public/CSF/grimbergen/research/SPEAR/spearmain.html)
