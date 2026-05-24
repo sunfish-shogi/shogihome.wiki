@@ -87,6 +87,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * Aoba
   * [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
   * [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
+  * [AobaZero](https://github.com/kobanium/aobazero)
 * 水匠（旧バージョン） / 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
@@ -103,15 +104,16 @@ Please follow license of each softwares and services, and be careful not to caus
 * [HCPU Shogi](https://github.com/toame/hcpu_shogi/releases) (駒落ち専用)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [Qhapaq](https://github.com/qhapaq-49/qhapaq-bin/releases)
-* [AobaZero](https://github.com/kobanium/aobazero)
 * [Miacis](https://github.com/SakodaShintaro/Miacis)
 * [技巧](https://github.com/gikou-official/Gikou)
+* GPS
+  * [GPSFish](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php?GPSFish)
+  * [GPS将棋](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/)
+* [ZigJig](https://github.com/ai5/ZigJig)
 * [Z Shogi](https://github.com/usumerican/zshogi)
 * [うさぴょん2](http://usapyon.game.coocan.jp/usapyon2/)
 * [Bonanza6.0 USI](http://garnet-alice.net/shogiengine/bonanza_usi/)
 * [Sunfish](https://github.com/sunfish-shogi/sunfish4)
-* [GPSFish](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php?GPSFish)
-* [GPS将棋](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/)
 * [Spear](http://www.cloud.teu.ac.jp/public/CSF/grimbergen/research/SPEAR/spearmain.html)
 
 # USI 詰将棋エンジン / USI Mate Engines
