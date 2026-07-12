@@ -78,6 +78,8 @@ Please follow license of each softwares and services, and be careful not to caus
     * [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
   * Fuupi
     * [Kanade](https://fuuppi.booth.pm/items/7108913) (2025-06-29 - 有料 5,000JPY)
+* koron
+  * [『ぱらべらむ』TSEC7 一部4位 二部2位](https://koron-shogi.booth.pm/items/8608042) (2026-07-12 有料 4,000JPY)
 * ponkotsu
   * [ponkotsu第35回世界コンピュータ将棋選手権バージョン](https://booth.pm/ja/items/6891039) (2025-05-06 有料 2,000JPY)
 * ねね将棋
