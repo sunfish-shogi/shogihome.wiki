@@ -97,6 +97,8 @@ Please follow license of each softwares and services, and be careful not to caus
   * [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
   * [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
   * [AobaZero](https://github.com/kobanium/aobazero)
+* [なぎさ](https://ngs436.booth.pm/)
+  * [将棋AI 評価関数+エンジン](https://ngs436.booth.pm/items/8639574) (2026-07-22)
 * 水匠（旧バージョン） / 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
