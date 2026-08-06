@@ -209,6 +209,7 @@ Please follow license of each softwares and services, and be careful not to caus
     - [棋神アナリティクス](https://kishin-analytics.heroz.jp/)
     - [棋譜分析AI](https://shogi-club-analysis.userlocal.jp/)
     - [KENTO](https://www.kento-shogi.com/)
+    - [将棋MAP](https://shogimap.com/)
   - その他
     - [Shogi Playground](https://play.mogproject.com/)
     - [将棋山脈](http://shogi-s.com/)
@@ -228,7 +229,6 @@ Please follow license of each softwares and services, and be careful not to caus
   - [KifuBase](http://kakinoki.o.oo7.jp/)
   - [棋譜エクスプローラー](http://kifu.siganus.com/)
   - [BookConv](https://github.com/ai5/BookConv)
-  - [将棋MAP](https://shogimap.com/)
   - [棋譜UP](https://kifup.jcytp.net/)
 - JavaScript 将棋盤
   - [Kifu for JS](https://kifu-for-js.81.la/)
