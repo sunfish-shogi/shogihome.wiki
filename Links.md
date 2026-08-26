@@ -210,6 +210,7 @@ Please follow license of each softwares and services, and be careful not to caus
     - [棋譜分析AI](https://shogi-club-analysis.userlocal.jp/)
     - [KENTO](https://www.kento-shogi.com/)
     - [将棋MAP](https://shogimap.com/)
+    - [ストリーマー将棋盤](https://shared-shogi-board.web.app/)
   - その他
     - [Shogi Playground](https://play.mogproject.com/)
     - [将棋山脈](http://shogi-s.com/)
