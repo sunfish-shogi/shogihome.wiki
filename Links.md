@@ -190,6 +190,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - [iShogi](https://ishogi.app/)
   - [Miacis将棋](https://play.google.com/store/apps/details?id=com.tokumini.miacisshogi)
   - [きふみAI](https://kifumiai.com/)
+  - [将棋ログ](https://vida-apps.jp/shogi-log/)
 - Web
   - 対局
     - [将棋丸](https://shogimaru.github.io/shogimaru/)
