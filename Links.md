@@ -149,6 +149,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - [ShogiGUI](http://shogigui.siganus.com/)
 - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
 - [MyShogi](https://github.com/yaneurao/MyShogi)
+- [棋想](https://kisou.dai-chn.com/)
 - [ShogiBoardQ](https://hnakada123.github.io/ShogiBoardQ/)
 - [将棋丸](https://shogimaru.github.io/shogimaru/)
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
