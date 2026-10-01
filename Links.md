@@ -191,9 +191,7 @@ Please follow license of each softwares and services, and be careful not to caus
     - [iOS](https://apps.apple.com/jp/app/%E5%B0%86%E6%A3%8B%E3%82%A2%E3%83%97%E3%83%AA-%E5%B0%86%E7%9A%87/id525195399)
   - [iShogi](https://ishogi.app/)
   - [Miacis将棋](https://play.google.com/store/apps/details?id=com.tokumini.miacisshogi)
-  - [きふみAI](https://kifumiai.com/)
   - [将棋ログ](https://vida-apps.jp/shogi-log/)
-  - [Shogi Vault](https://apps.apple.com/jp/app/shogi-vault-%E5%B0%86%E6%A3%8B%E7%A0%94%E7%A9%B6/id6799314216)
 - Web
   - 対局
     - [将棋丸](https://shogimaru.github.io/shogimaru/)
