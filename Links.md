@@ -143,6 +143,10 @@ Please follow license of each softwares and services, and be careful not to caus
   - [なのは詰め最終版？公開！](http://vivio.blog.shinobi.jp/%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E5%B0%86%E6%A3%8B/%E3%81%AA%E3%81%AE%E3%81%AF%E8%A9%B0%E3%82%81%E6%9C%80%E7%B5%82%E7%89%88%EF%BC%9F%E5%85%AC%E9%96%8B%EF%BC%81)
   - [なのは詰め64bit版](http://vivio.blog.shinobi.jp/%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E5%B0%86%E6%A3%8B/%E3%81%AA%E3%81%AE%E3%81%AF%E8%A9%B0%E3%82%8164bit%E7%89%88)
 
+# USI 必至問題解答エンジン / USI Brinkmate Engine
+
+* [水匠BM](https://github.com/tayayan/Suisho-BM)
+
 # USI 対応 GUI / GUI Apps for USI
 
 - [ShogiHome](https://github.com/sunfish-shogi/shogihome)
