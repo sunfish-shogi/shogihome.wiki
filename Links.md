@@ -7,6 +7,8 @@ Please follow license of each softwares and services, and be careful not to caus
 # 記事 / Articles
 
 * ShogiHome リリース記事
+  * [ShogiHome v1.30.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/na33701c69188)
+  * [2026年10月4日 ShogiHome デスクトップ版パッチアップデートとブラウザ版機能強化など](https://note.com/ryosuke_kubo/n/nda695182087d)
   * [ShogiHome ブラウザアプリの強化版を試験公開](https://note.com/ryosuke_kubo/n/n38b6c90da525)
   * [ShogiHome v1.29.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/nf7ed92b3b3f8)
   * [ShogiHome v1.28.0 リリースと関連ニュース](https://note.com/ryosuke_kubo/n/n73633b354220)
