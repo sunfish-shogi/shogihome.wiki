@@ -38,6 +38,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [インストールせずに使える将棋AI](https://note.com/ryosuke_kubo/n/n59a904aec989)
   * [BookConvを使った定跡ファイル変換](https://note.com/ryosuke_kubo/n/n1de5c7f363ea)
 * メディア掲載
+  * [【特別対談・前編】将棋AI開発者 たややんさんが驚いた 藤井聡太名人のAI活用術](https://www.youtube.com/watch?v=dG9oRZDEhUw&t=153s)
   * [2026年最新の将棋AI事情＆将棋AI導入方法！ | 将棋情報局](https://book.mynavi.jp/shogi/detail/id=149624)
   * [あったら便利かなというツールを 藤井聡太王位 名古屋城こども王位戦 - YouTube](https://youtu.be/6QqXIseslOY?si=opPpl021CWB9PDI3&t=875) - 中日新聞 東京新聞 将棋【公式】 YouTube チャンネル
   * [Mac/Linuxでも楽しめる将棋アプリ「ShogiHome」が公開 ～オープンソース、Electron製 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1600459.html)
