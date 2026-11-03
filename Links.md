@@ -156,6 +156,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - [MyShogi](https://github.com/yaneurao/MyShogi)
 - [棋想](https://kisou.dai-chn.com/)
 - [ShogiBoardQ](https://hnakada123.github.io/ShogiBoardQ/)
+- [TanukiColiseum](https://github.com/nodchip/TanukiColiseum)
 - [将棋丸](https://shogimaru.github.io/shogimaru/)
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
 - [BCMGames (旧BCMShogi)](https://www.chessvariants.com/programs.dir/bcmshogi.html)
