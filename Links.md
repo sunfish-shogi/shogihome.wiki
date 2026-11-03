@@ -60,6 +60,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * やねうら王 / ふかうら王
   * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
+  * [つようら王11mini/microを無料公開(全体公開)](https://yaneurao.fanbox.cc/posts/12761272)
   * [「1秒評価関数 公開します！」](https://yaneurao.fanbox.cc/posts/12255550)
 * tanuki-
   * [BOOTH](https://lessertanuki.booth.pm/)
