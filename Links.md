@@ -98,8 +98,9 @@ Please follow license of each softwares and services, and be careful not to caus
 * ねね将棋
   * [WCSC36ビルド](https://github.com/select766/shogi-nnue-experiment-2026/releases/tag/wcsc36) (2026-04-29) [ブログ記事](https://select766.hatenablog.com/entry/2026/05/06/190100)
 * BLOSSOM
-  * [v00.02](https://x.com/senninha_a/status/1977736020062789916) (2025-10-13)
-  * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872) (2023-05-06)
+  * [Ver.00.03](https://x.com/senninha_a/status/2119081722306502759) (2026-11-07)
+  * [Ver.00.02](https://x.com/senninha_a/status/1977736020062789916) (2025-10-13)
+  * [Ver.00.01](https://twitter.com/senninha_a/status/1654675205464399872) (2023-05-06)
 * Aoba
   * [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
   * [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
