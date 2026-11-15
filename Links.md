@@ -64,7 +64,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [「1秒評価関数 公開します！」](https://yaneurao.fanbox.cc/posts/12255550)
 * tanuki-
   * [BOOTH](https://lessertanuki.booth.pm/)
-    * [将棋 AI 『お紅さん狸』 (tanuki- 文部科学大臣杯第 7 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/9152357) (2026-11-15 有料 9,800)
+    * [『お紅さん狸』 (tanuki- 文部科学大臣杯第 7 回世界将棋 AI 電竜戦本戦バージョン)](https://lessertanuki.booth.pm/items/9152357) (2026-11-15 有料 9,800)
     * [『毘沙門狸』 (tanuki- 第 7 回電竜戦 TSEC ノー相居飛車指定局面と先手持ち時間 0 戦バージョン)](https://booth.pm/ja/items/8606743) (2026-07-12 有料 9,800)
     * [『六角堂狸』 (tanuki- 第 36 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/8303452) (2026-05-05 有料 9,800JPY)
     * [『zimetu』 (tanuki- 『王者の盤狂わせ』公式 X アカウント 1000 フォロワー達成記念バージョン)](https://lessertanuki.booth.pm/items/7916789) (2026-01-26 無料)
