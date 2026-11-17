@@ -80,7 +80,10 @@ Please follow license of each softwares and services, and be careful not to caus
     * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
 * Penguin & Fuuppi
   * United of Penguin & Fuuppi
+    * [奏乗 DR7版](https://fuuppi.booth.pm/items/9167633) (2026-11-17 有料 4,980JPY)
+    * [奏乗 DR7版　豪華版](https://fuuppi.booth.pm/items/9167795) (2026-11-17 有料 9,800JPY)
     * [奏乗 TSEC7版](https://fuuppi.booth.pm/items/8606196) (2026-07-12 有料 4,980JPY)
+    * [奏乗 TSEC7版　豪華版](https://fuuppi.booth.pm/items/8610409) (2026-07-13 有料 9,800JPY)
     * [奏乗 WCSC36版](https://fuuppi.booth.pm/items/8311823) (2026-05-05 有料 4,980JPY)
     * [奏乗 DR6版](https://fuuppi.booth.pm/items/7736387) (2025-12-07 有料 4,980JPY)
   * Penguin
