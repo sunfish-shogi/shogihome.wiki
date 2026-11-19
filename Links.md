@@ -163,6 +163,7 @@ Please follow license of each softwares and services, and be careful not to caus
 - [将棋所](http://shogidokoro2.stars.ne.jp/)
 - [ShogiGUI](http://shogigui.siganus.com/)
 - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
+- [ShogiMultiAgent](https://github.com/yaneurao/ShogiMultiAgent)
 - [MyShogi](https://github.com/yaneurao/MyShogi)
 - [棋想](https://kisou.dai-chn.com/)
 - [ShogiBoardQ](https://hnakada123.github.io/ShogiBoardQ/)
