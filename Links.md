@@ -97,6 +97,8 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ponkotsu第36回世界コンピュータ将棋選手権バージョン](https://booth.pm/ja/items/8321632) (2026-05-06 有料 9,800JPY)
   * [ponkotsu第35回世界コンピュータ将棋選手権バージョン](https://booth.pm/ja/items/6891039) (2025-05-06 有料 2,000JPY)
 * 大納言
+  * [第七回電竜戦本戦「Nnuenagon」評価関数](https://dainagon-shogi.booth.pm/items/9179687) (2026-11-20 有料 4,000JPY)
+  * [第七回電竜戦本戦「Nnuenagon」評価関数＋おまけ+Dainagon](https://dainagon-shogi.booth.pm/items/9185489) (2026-11-20 有料 6,000JPY)
   * [電竜戦TSEC7版Dainagon_v2（CUDA版）](https://github.com/Harumichi-Toshiki/Dainagon/releases/tag/Dainagon_v2C) (2026-07-16)
   * [電竜戦TSEC7版Dainagon_v2（DirectML版）](https://github.com/Harumichi-Toshiki/Dainagon/releases/tag/Dainagon_v2) (2026-07-14)
   * [電竜戦TSEC7「Nnuenagon」・使用定跡](https://dainagon-shogi.booth.pm/items/8607978) (2026-07-12 有料 3,000JPY)
