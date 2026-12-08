@@ -112,7 +112,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [AobaNNUE v1.1](https://github.com/yssaya/AobaNNUE/releases/tag/v1.1) (2026-01-03)
   * [AobaNNUE v1](https://github.com/yssaya/AobaNNUE/releases/tag/v1) (2025-11-11)
   * [AobaZero](https://github.com/kobanium/aobazero)
-* [なぎさ](https://ngs436.booth.pm/)
+* なぎさ
   * [NAGISA_V4](https://github.com/keinoda/YaneuraOu/releases/tag/nagisa-v4) (2026-10-31)
   * [NAGISA_V3 v3.1](https://github.com/keinoda/YaneuraOu/releases/tag/nagisa-v3.1) (2026-07-24)
   * [NAGISA_V3](https://ngs436.booth.pm/items/8639574) (2026-07-22)
