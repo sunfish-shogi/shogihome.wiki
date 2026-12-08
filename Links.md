@@ -116,6 +116,10 @@ Please follow license of each softwares and services, and be careful not to caus
   * [NAGISA_V4](https://github.com/keinoda/YaneuraOu/releases/tag/nagisa-v4) (2026-10-31)
   * [NAGISA_V3 v3.1](https://github.com/keinoda/YaneuraOu/releases/tag/nagisa-v3.1) (2026-07-24)
   * [NAGISA_V3](https://ngs436.booth.pm/items/8639574) (2026-07-22)
+* yfamate
+  * [Ferret](https://yfamate.booth.pm/items/9304739) (2026-12-05)
+  * [MCTS評価関数『pk256c3』](https://yfamate.booth.pm/items/9183647) (2026-11-20)
+  * [Serius](https://booth.pm/ja/items/9158204) (2026-11-16)
 * p2shogi
   * [p2shogi v9](https://github.com/pekoshi/p2shogi/releases/tag/v9)
 * 水匠（旧バージョン） / 振電
