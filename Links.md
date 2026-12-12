@@ -119,7 +119,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * yfamate
   * [Ferret](https://yfamate.booth.pm/items/9304739) (2026-12-05)
   * [MCTS評価関数『pk256c3』](https://yfamate.booth.pm/items/9183647) (2026-11-20)
-  * [Serius](https://booth.pm/ja/items/9158204) (2026-11-16)
+  * [Sirius](https://booth.pm/ja/items/9158204) (2026-11-16)
 * p2shogi
   * [p2shogi v9](https://github.com/pekoshi/p2shogi/releases/tag/v9)
 * 水匠（旧バージョン） / 振電
