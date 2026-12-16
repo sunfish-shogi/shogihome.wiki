@@ -78,6 +78,10 @@ Please follow license of each softwares and services, and be careful not to caus
   * [GitHub](https://github.com/nodchip/tanuki-)
     * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
     * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
+* RAMU
+  * [「RAMU DR7」評価関数 3 種セット (RAMU mini・RAMU・RAMU big / FT 1536・2304・3072)](https://sh11235.booth.pm/items/9207955) (2026-11-24 有料 9,800JPY)
+  * [第7回電竜戦「RAMU DR7」評価関数・エンジン一式](https://sh11235.booth.pm/items/9202483) (2026-11-24 有料 4,980JPY)
+  * [COCO」評価関数・エンジン (無料)](https://sh11235.booth.pm/items/9207970) (2026-11-24)
 * Penguin & Fuuppi
   * United of Penguin & Fuuppi
     * [奏乗 DR7版](https://fuuppi.booth.pm/items/9167633) (2026-11-17 有料 4,980JPY)
