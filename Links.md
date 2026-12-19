@@ -126,6 +126,8 @@ Please follow license of each softwares and services, and be careful not to caus
   * [Sirius](https://booth.pm/ja/items/9158204) (2026-11-16)
 * p2shogi
   * [p2shogi v9](https://github.com/pekoshi/p2shogi/releases/tag/v9)
+* Rijin
+  * [Rijin1.0](https://x.com/Kabutooki/status/2133485268045066680)
 * 水匠（旧バージョン） / 振電
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
