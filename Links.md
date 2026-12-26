@@ -129,6 +129,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * Rijin
   * [Rijin1.0](https://x.com/Kabutooki/status/2133485268045066680) (2026-12-17)
 * 水匠（旧バージョン） / 振電
+  * [水匠公開データ - Google ドライブ](https://drive.google.com/drive/folders/19Al69YMkJ_cXSBhtn8df9yfxhn8QFCYo?usp=sharing)
   * [【2025年最新将棋AI】振り飛車を指して最強！将棋AI「振電3」を導入しよう！【将棋AI水匠／たややん】](https://www.youtube.com/watch?v=07PhE_I6c1s)
   * [水匠5評価関数ファイル](https://github.com/yaneurao/YaneuraOu/releases/tag/suisho5)
   * [やねうら王7.6.3 水匠5](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.3)
